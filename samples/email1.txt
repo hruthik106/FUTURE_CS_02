@@ -1,0 +1,15 @@
+Subject: Urgent: Suspicious Login Attempt Detected
+
+Dear User,
+
+We detected a login attempt from an unknown device and location.
+
+For your security, your account has been temporarily restricted. Please verify your identity immediately to restore access.
+
+Verify your account here:
+http://secure-account-verification-alert.com
+
+If no action is taken within 24 hours, your account will be permanently locked.
+
+Regards,
+Security Team
